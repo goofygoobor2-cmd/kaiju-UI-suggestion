@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="54.022709mm"
+   height="17.477049mm"
+   viewBox="0 0 54.022709 17.477049"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (ebf0e940d0, 2025-05-08)"
+   sodipodi:docname="UI export.svg"
+   inkscape:export-batch-path="assets"
+   inkscape:export-batch-name="UI export"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#d5d5d5"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.17"
+     inkscape:cx="2002.9412"
+     inkscape:cy="1279.4118"
+     inkscape:window-width="1280"
+     inkscape:window-height="728"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer3"
+     showguides="false"
+     inkscape:lockguides="false" />
+  <defs
+     id="defs1">
+    <linearGradient
+       id="linearGradient64"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#ababab;stop-opacity:1;"
+         offset="0"
+         id="stop64" />
+      <stop
+         style="stop-color:#9b9b9b;stop-opacity:1;"
+         offset="1"
+         id="stop65" />
+    </linearGradient>
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect64"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,0,0,1 @ F,0,0,1,0,4.2333335,0,1 @ F,0,0,1,0,4.2333335,0,1 @ F,0,0,1,0,4.2333334,0,1"
+       radius="16"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
+    <inkscape:path-effect
+       effect="fillet_chamfer"
+       id="path-effect61"
+       is_visible="true"
+       lpeversion="1"
+       nodesatellites_param="F,0,0,1,0,0,0,1 @ F,0,0,1,0,4.2333335,0,1 @ F,0,0,1,0,4.2333335,0,1 @ F,0,0,1,0,4.2333334,0,1"
+       radius="16"
+       unit="px"
+       method="auto"
+       mode="F"
+       chamfer_steps="1"
+       flexible="false"
+       use_knot_distance="true"
+       apply_no_radius="true"
+       apply_with_radius="true"
+       only_selected="false"
+       hide_knots="false" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient64"
+       id="linearGradient65"
+       x1="19.84375"
+       y1="112.44791"
+       x2="11.024305"
+       y2="119.79745"
+       gradientUnits="userSpaceOnUse" />
+  </defs>
+  <g
+     inkscape:label="background and outline"
+     inkscape:groupmode="layer"
+     id="layer1"
+     style="display:inline"
+     transform="translate(-9.9218743,-109.69183)">
+    <g
+       id="g9">
+      <g
+         id="g67"
+         transform="matrix(1.5853197,0,0,1.5853197,-5.8074696,-64.204795)">
+        <circle
+           style="fill:url(#linearGradient65);fill-opacity:1;stroke:none;stroke-width:2.549;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:30.0561;stroke-opacity:1;paint-order:markers stroke fill"
+           id="path59"
+           cx="15.434028"
+           cy="115.20399"
+           r="5.5121527" />
+        <path
+           style="fill:none;fill-opacity:1;stroke:#838383;stroke-width:0.655978;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1.31195, 1.31195;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers stroke fill"
+           d="m 39.366575,121.77872 1.099028,0.8706 a 5.1726764,5.1726764 77.68157 0 1 1.397862,6.40128 11.104395,11.104395 126.93853 0 1 -2.431929,3.23449"
+           id="path60"
+           sodipodi:nodetypes="cccc"
+           inkscape:path-effect="#path-effect61"
+           inkscape:original-d="m 39.366575,121.77872 4.417372,3.49923 -2.90136,5.69951 -1.451051,1.30763"
+           transform="matrix(1.0013226,0,0,0.9829132,-24.123824,-9.6805602)" />
+        <path
+           style="fill:none;fill-opacity:1;stroke:#838383;stroke-width:0.655978;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1.31195, 1.31195;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers stroke fill"
+           d="m 39.366575,121.77872 a 11.46697,11.46697 69.420382 0 1 2.642848,7.03878 3.7254151,3.7254151 126.62801 0 1 -2.577887,3.46759"
+           id="path62"
+           sodipodi:nodetypes="cccc"
+           inkscape:path-effect="#path-effect64"
+           inkscape:original-d="m 39.366575,121.77872 2.442184,2.81021 0.314062,6.6182 -2.691285,1.07796"
+           transform="matrix(0,-1.0022319,0.97435738,0,-108.37223,155.20288)" />
+      </g>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:12.3038px;font-family:Carlito;-inkscape-font-specification:'Carlito, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#b5b5b5;fill-opacity:1;stroke:none;stroke-width:1.03169;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:2.06337, 2.06337;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers stroke fill"
+         x="30.451576"
+         y="121.41525"
+         id="text67"><tspan
+           sodipodi:role="line"
+           id="tspan67"
+           style="fill:#b5b5b5;fill-opacity:1;stroke-width:1.03169"
+           x="30.451576"
+           y="121.41525">Object</tspan></text>
+    </g>
+  </g>
+</svg>

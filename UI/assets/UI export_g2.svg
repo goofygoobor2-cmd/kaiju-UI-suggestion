@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="40.375004mm"
+   height="40.007557mm"
+   viewBox="0 0 40.375004 40.007557"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (ebf0e940d0, 2025-05-08)"
+   sodipodi:docname="UI export.svg"
+   inkscape:export-batch-path="assets"
+   inkscape:export-batch-name="UI export"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#d5d5d5"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.17"
+     inkscape:cx="2002.9412"
+     inkscape:cy="1279.4118"
+     inkscape:window-width="1280"
+     inkscape:window-height="728"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer3"
+     showguides="false"
+     inkscape:lockguides="false" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="background and outline"
+     inkscape:groupmode="layer"
+     id="layer1"
+     style="display:inline"
+     transform="translate(-105.6168,-545.58213)">
+    <g
+       id="g2"
+       transform="matrix(1.3436711,0,0,1.3436711,-36.297439,-201.09288)">
+      <path
+         id="path44"
+         style="opacity:1;fill:#ffaa01;fill-opacity:1;stroke:none;stroke-width:2.71227;stroke-linecap:square;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1;paint-order:markers stroke fill"
+         d="m 115.2253,555.69826 c 0.58738,3e-5 1.16195,0.17157 1.65321,0.49347 l 2.92523,1.91656 0.2019,0.13195 c 0.64423,0.42208 1.39767,0.64696 2.16786,0.64696 h 0.73532 11.4873 c 0.70308,0 1.26896,0.56585 1.26896,1.26889 v 15.86478 c 0,0.70301 -0.56588,1.26893 -1.26896,1.26893 h -27.50984 c -0.70304,0 -1.26948,-0.56592 -1.26948,-1.26893 v -15.86478 c 0,-0.1006 0.0103,-0.19845 0.0344,-0.29216 l -0.0344,0.002 v -3.26752 c -3.1e-4,-0.49753 0.4031,-0.90094 0.90063,-0.90066 z"
+         sodipodi:nodetypes="cccccssssssscccccc" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:5.52082px;font-family:Carlito;-inkscape-font-specification:'Carlito, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;opacity:1;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.751001;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:markers stroke fill"
+         x="108.51347"
+         y="585.43213"
+         id="text44"><tspan
+           sodipodi:role="line"
+           id="tspan44"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:5.52082px;font-family:Carlito;-inkscape-font-specification:'Carlito, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#ffffff;fill-opacity:1;stroke-width:0.751"
+           x="108.51347"
+           y="585.43213">characters</tspan></text>
+    </g>
+  </g>
+</svg>

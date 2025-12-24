@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="87.499954mm"
+   height="14.288178mm"
+   viewBox="0 0 87.499954 14.288178"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (ebf0e940d0, 2025-05-08)"
+   sodipodi:docname="UI export.svg"
+   inkscape:export-batch-path="assets"
+   inkscape:export-batch-name="UI export"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#d5d5d5"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.17"
+     inkscape:cx="2002.9412"
+     inkscape:cy="1279.4118"
+     inkscape:window-width="1280"
+     inkscape:window-height="728"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer3"
+     showguides="false"
+     inkscape:lockguides="false" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="background and outline"
+     inkscape:groupmode="layer"
+     id="layer1"
+     style="display:inline"
+     transform="translate(-12.286657,-184.93762)">
+    <g
+       id="g12">
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:12.3038px;font-family:Carlito;-inkscape-font-specification:'Carlito, Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#b5b5b5;fill-opacity:1;stroke:none;stroke-width:1.03169;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:2.06337, 2.06337;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers stroke fill"
+         x="30.409523"
+         y="196.3622"
+         id="text100"><tspan
+           sodipodi:role="line"
+           id="tspan100"
+           style="fill:#b5b5b5;fill-opacity:1;stroke-width:1.03169"
+           x="30.409523"
+           y="196.3622">Particle Effect</tspan></text>
+      <g
+         id="g101"
+         transform="matrix(1.2437339,0,0,1.2437339,-2.4603523,-26.539874)">
+        <ellipse
+           style="fill:#a0a0a0;fill-opacity:1;stroke:none;stroke-width:0.856678;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1.71334, 1.71334;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers stroke fill"
+           id="path99"
+           cx="14.488594"
+           cy="172.85144"
+           rx="2.6315489"
+           ry="2.8170829" />
+        <ellipse
+           style="fill:#a0a0a0;fill-opacity:1;stroke:none;stroke-width:0.606566;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1.21312, 1.21312;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers stroke fill"
+           id="ellipse99"
+           cx="18.983397"
+           cy="176.60484"
+           rx="1.8632535"
+           ry="1.9946197" />
+        <ellipse
+           style="fill:#a0a0a0;fill-opacity:1;stroke:none;stroke-width:0.444448;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:0.88889, 0.88889;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers stroke fill"
+           id="ellipse100"
+           cx="15.754884"
+           cy="180.06097"
+           rx="1.3652589"
+           ry="1.4615147" />
+      </g>
+    </g>
+  </g>
+</svg>

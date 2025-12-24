@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="40.375011mm"
+   height="29.0123mm"
+   viewBox="0 0 40.375011 29.0123"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (ebf0e940d0, 2025-05-08)"
+   sodipodi:docname="UI export.svg"
+   inkscape:export-batch-path="assets"
+   inkscape:export-batch-name="UI export"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#d5d5d5"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.17"
+     inkscape:cx="2002.9412"
+     inkscape:cy="1279.4118"
+     inkscape:window-width="1280"
+     inkscape:window-height="728"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer3"
+     showguides="false"
+     inkscape:lockguides="false" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="background and outline"
+     inkscape:groupmode="layer"
+     id="layer1"
+     style="display:inline"
+     transform="translate(-155.55669,-545.58244)">
+    <path
+       id="path45"
+       style="fill:#ffaa01;fill-opacity:1;stroke:none;stroke-width:3.6444;stroke-linecap:square;stroke-linejoin:bevel;stroke-dasharray:none;stroke-opacity:1;paint-order:markers stroke fill"
+       d="m 168.46735,545.58281 c 0.78925,4e-5 1.56128,0.23054 2.22137,0.66306 l 3.93055,2.57523 0.27129,0.1773 c 0.86563,0.56713 1.87801,0.8693 2.91289,0.8693 h 0.98803 15.43515 c 0.94471,0 1.70507,0.76032 1.70507,1.70497 v 21.31705 c 0,0.94461 -0.76036,1.70502 -1.70507,1.70502 h -36.96418 c -0.94465,0 -1.70576,-0.76041 -1.70576,-1.70502 v -21.31705 c 0,-0.13517 0.0138,-0.26665 0.0462,-0.39257 l -0.0462,0.003 v -4.39047 c -4.2e-4,-0.66852 0.54163,-1.21057 1.21015,-1.21019 z"
+       sodipodi:nodetypes="cccccssssssscccccc"
+       inkscape:label="path45" />
+  </g>
+</svg>
